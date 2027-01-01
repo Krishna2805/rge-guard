@@ -16,19 +16,33 @@ It reads commands as text, and the way it sorts them is heuristic. Use it agains
 
 ## Quick start
 
-You need Python 3.10 or newer. In PowerShell:
+You need Python 3.10 or newer. Type the commands in PowerShell.
+
+**1. Install RGE**, once on your computer. It is the same program for Antigravity and Claude Code:
 
 ```powershell
 py -m pip install rge-guard
-cd C:\path\to\your\project
-py -m rge init           # protects Antigravity in this project
-py -m rge cc install     # protects Claude Code in this project
 ```
 
-**Each AI needs its own command, in each project.** If you use both, run both: an agent in a host that is not set up runs without RGE, and
-nothing on the screen says so.
+**2. Switch it on in your project**, with the command for the AI you use there. If you use both, run both:
 
-Then start a new chat and check that it works:
+```powershell
+cd C:\path\to\your\project
+py -m rge init           # for Antigravity
+py -m rge cc install     # for Claude Code (cc = Claude Code)
+```
+
+The default rules work from now on. Repeat this step in every project: an agent that is not set up runs without RGE, and nothing on the
+screen says so.
+
+| | Antigravity | Claude Code |
+|---|---|---|
+| Switch RGE on | `py -m rge init` | `py -m rge cc install` |
+| Default rules | 17 | 14 |
+| File with the rules | `.agents\rge.agsl`, created by `rge init` | none at first: the default rules are built in |
+| To change the rules | edit that file | run `py -m rge cc rules` once, then edit `.claude\rge.agsl` (see [Your own rules](#your-own-rules)) |
+
+**3. Check that it works**, in a new chat:
 
 - Antigravity: ask it to create `.agents\test.txt`. RGE blocks it and names `DENY-PROTECTED-WRITE`.
 - Claude Code: ask it to create `.claude\hooks\test.txt`. RGE blocks it and names the same rule.
@@ -60,8 +74,13 @@ The complete table, and how RGE reads scripts, is in the
 
 ## Your own rules
 
-- Antigravity: edit `.agents\rge.agsl` in the project.
-- Claude Code: `py -m rge cc rules` writes `.claude\rge.agsl` for you to edit.
+You only need this section if you want to add or change rules.
+
+- **Antigravity:** open `.agents\rge.agsl` in the project and edit it. `rge init` has already created it.
+- **Claude Code:** run `py -m rge cc rules` in the project, once. It copies the 14 built-in rules into `.claude\rge.agsl`, and from then on
+  this file is used **instead of** the built-in rules. Keep the lines that are there and add yours below them.
+
+Each AI reads only its own file. If a rule should count for both, write it into both files.
 
 Protecting a file or folder of your own takes two lines, one for changing and one for deleting, each with a name of its own. To be
 asked, write `can ... -> escalate`; to block, `cannot ... -> deny`:
