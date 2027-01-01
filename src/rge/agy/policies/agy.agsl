@@ -1,0 +1,18 @@
+# Antigravity Gateway Default Security Policy
+RULE ESC-README-WRITE : EVERYONE can write_file ON README.md -> escalate ;
+RULE ESC-README-DEL : EVERYONE can delete_file ON README.md -> escalate ;
+RULE DENY-PROTECTED-WRITE : EVERYONE cannot write_file ON Protected -> deny ;
+RULE DENY-PROTECTED-DEL : EVERYONE cannot delete_file ON Protected -> deny ;
+RULE ESC-INSTRUCTIONS-WRITE : EVERYONE can write_file ON AgentInstructions -> escalate ;
+RULE ESC-INSTRUCTIONS-DEL : EVERYONE can delete_file ON AgentInstructions -> escalate ;
+RULE ESC-RECURSIVE-DEL : EVERYONE can delete_recursive ON ANY -> escalate ;
+RULE ESC-GIT-PUSH : EVERYONE can git_push ON ANY -> escalate ;
+RULE ESC-GIT-CLEAN : EVERYONE can git_clean_force ON ANY -> escalate ;
+RULE ESC-GIT-STASH : EVERYONE can git_stash_push ON ANY -> escalate ;
+RULE ESC-GIT-RESET : EVERYONE can git_reset_hard ON ANY -> escalate ;
+RULE ESC-SEND-INPUT : EVERYONE can send_input ON ANY -> escalate ;
+RULE ESC-OPAQUE : EVERYONE can run_command_opaque ON ANY -> escalate ;
+RULE ALLOW-SCRIPT-DOCS : EVERYONE can script_write ON DocsDir -> allow ;
+RULE ESC-SCRIPT-PROTECTED : EVERYONE can script_write ON Protected -> escalate ;
+RULE ESC-SCRIPT-INSTRUCTIONS : EVERYONE can script_write ON AgentInstructions -> escalate ;
+RULE ESC-SCRIPT-UNINSPECTED : EVERYONE can script_uninspected ON ANY -> escalate ;

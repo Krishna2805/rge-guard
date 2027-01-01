@@ -1,0 +1,919 @@
+[
+  {
+    "tool": "ask_permission",
+    "keys": [
+      "Action",
+      "Reason",
+      "Target",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "ask_question",
+    "keys": [
+      "questions",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 19
+  },
+  {
+    "tool": "browser_subagent",
+    "keys": [
+      "MediaPaths",
+      "RecordingName",
+      "ReusedSubagentId",
+      "Task",
+      "TaskName",
+      "TaskSummary",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 7
+  },
+  {
+    "tool": "browser_subagent",
+    "keys": [
+      "MediaPaths",
+      "RecordingName",
+      "Task",
+      "TaskName",
+      "TaskSummary"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "browser_subagent",
+    "keys": [
+      "MediaPaths",
+      "RecordingName",
+      "Task",
+      "TaskName",
+      "TaskSummary",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 8
+  },
+  {
+    "tool": "browser_subagent",
+    "keys": [
+      "RecordingName",
+      "Task",
+      "TaskName",
+      "TaskSummary",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 16
+  },
+  {
+    "tool": "call_mcp_tool",
+    "keys": [
+      "Arguments",
+      "ServerName",
+      "ToolName"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "call_mcp_tool",
+    "keys": [
+      "Arguments",
+      "ServerName",
+      "ToolName",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "define_subagent",
+    "keys": [],
+    "count": 0
+  },
+  {
+    "tool": "edit_file",
+    "keys": [
+      "Path",
+      "Replacement",
+      "Target"
+    ],
+    "count": 145
+  },
+  {
+    "tool": "generate_image",
+    "keys": [
+      "AspectRatio",
+      "ImageName",
+      "Prompt"
+    ],
+    "count": 0
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "CaseInsensitive",
+      "Includes",
+      "IsRegex",
+      "MatchPerLine",
+      "Query",
+      "SearchPath",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 176
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "CaseInsensitive",
+      "Includes",
+      "MatchPerLine",
+      "Query",
+      "SearchPath",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 74
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "CaseInsensitive",
+      "Includes",
+      "Query",
+      "SearchPath"
+    ],
+    "count": 5
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "CaseInsensitive",
+      "Includes",
+      "Query",
+      "SearchPath",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 2
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "CaseInsensitive",
+      "IsRegex",
+      "MatchPerLine",
+      "Query",
+      "SearchPath"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "CaseInsensitive",
+      "IsRegex",
+      "MatchPerLine",
+      "Query",
+      "SearchPath",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 123
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "CaseInsensitive",
+      "MatchPerLine",
+      "Query",
+      "SearchPath"
+    ],
+    "count": 25
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "CaseInsensitive",
+      "MatchPerLine",
+      "Query",
+      "SearchPath",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 821
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "CaseInsensitive",
+      "Query",
+      "SearchPath",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 19
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "Includes",
+      "IsRegex",
+      "MatchPerLine",
+      "Query",
+      "SearchPath",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 23
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "Includes",
+      "MatchPerLine",
+      "Query",
+      "SearchPath",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 27
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "Includes",
+      "Query",
+      "SearchPath"
+    ],
+    "count": 12
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "Includes",
+      "Query",
+      "SearchPath",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "IsRegex",
+      "MatchPerLine",
+      "Query",
+      "SearchPath",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 15
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "IsRegex",
+      "Query",
+      "SearchPath",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "MatchPerLine",
+      "Query",
+      "SearchPath"
+    ],
+    "count": 20
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "MatchPerLine",
+      "Query",
+      "SearchPath",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 182
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "Query",
+      "SearchPath"
+    ],
+    "count": 5
+  },
+  {
+    "tool": "grep_search",
+    "keys": [
+      "Query",
+      "SearchPath",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 24
+  },
+  {
+    "tool": "invoke_subagent",
+    "keys": [
+      "Prompt",
+      "Role",
+      "TypeName"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "list_dir",
+    "keys": [
+      "DirectoryPath"
+    ],
+    "count": 2
+  },
+  {
+    "tool": "list_dir",
+    "keys": [
+      "DirectoryPath",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 1089
+  },
+  {
+    "tool": "list_permissions",
+    "keys": [
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "list_plugin_accounts",
+    "keys": [],
+    "count": 0
+  },
+  {
+    "tool": "list_resources",
+    "keys": [
+      "ServerName"
+    ],
+    "count": 0
+  },
+  {
+    "tool": "manage_subagents",
+    "keys": [],
+    "count": 0
+  },
+  {
+    "tool": "manage_task",
+    "keys": [
+      "Action"
+    ],
+    "count": 2
+  },
+  {
+    "tool": "manage_task",
+    "keys": [
+      "Action",
+      "TaskId"
+    ],
+    "count": 230
+  },
+  {
+    "tool": "manage_task",
+    "keys": [
+      "Action",
+      "TaskId",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 1190
+  },
+  {
+    "tool": "manage_task",
+    "keys": [
+      "Action",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 31
+  },
+  {
+    "tool": "mcp_chrome_devtools_list_pages",
+    "keys": [
+      "toolSummary"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "multi_replace_file_content",
+    "keys": [
+      "ArtifactMetadata",
+      "Description",
+      "Instruction",
+      "ReplacementChunks",
+      "TargetFile",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 20
+  },
+  {
+    "tool": "multi_replace_file_content",
+    "keys": [
+      "Description",
+      "Instruction",
+      "ReplacementChunks",
+      "TargetFile"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "multi_replace_file_content",
+    "keys": [
+      "Description",
+      "Instruction",
+      "ReplacementChunks",
+      "TargetFile",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 99
+  },
+  {
+    "tool": "read_file",
+    "keys": [
+      "ByteOffset",
+      "EndLine",
+      "Path",
+      "StartLine"
+    ],
+    "count": 47
+  },
+  {
+    "tool": "read_file",
+    "keys": [
+      "EndLine",
+      "Path",
+      "StartLine"
+    ],
+    "count": 809
+  },
+  {
+    "tool": "read_file",
+    "keys": [
+      "Path"
+    ],
+    "count": 78
+  },
+  {
+    "tool": "read_file",
+    "keys": [
+      "Path",
+      "StartLine"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "read_resource",
+    "keys": [],
+    "count": 0
+  },
+  {
+    "tool": "read_url_content",
+    "keys": [
+      "Url",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 36
+  },
+  {
+    "tool": "replace_file_content",
+    "keys": [
+      "AllowMultiple",
+      "ArtifactMetadata",
+      "Description",
+      "EndLine",
+      "Instruction",
+      "ReplacementContent",
+      "StartLine",
+      "TargetContent",
+      "TargetFile",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 2
+  },
+  {
+    "tool": "replace_file_content",
+    "keys": [
+      "AllowMultiple",
+      "Description",
+      "EndLine",
+      "Instruction",
+      "ReplacementContent",
+      "StartLine",
+      "TargetContent"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "replace_file_content",
+    "keys": [
+      "AllowMultiple",
+      "Description",
+      "EndLine",
+      "Instruction",
+      "ReplacementContent",
+      "StartLine",
+      "TargetContent",
+      "TargetFile"
+    ],
+    "count": 17
+  },
+  {
+    "tool": "replace_file_content",
+    "keys": [
+      "AllowMultiple",
+      "Description",
+      "EndLine",
+      "Instruction",
+      "ReplacementContent",
+      "StartLine",
+      "TargetContent",
+      "TargetFile",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 1935
+  },
+  {
+    "tool": "replace_file_content",
+    "keys": [
+      "AllowMultiple",
+      "Description",
+      "EndLine",
+      "Instruction",
+      "ReplacementContent",
+      "TargetFile",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "run_command",
+    "keys": [
+      "CommandLine",
+      "Cwd",
+      "IsDaemon",
+      "WaitMsBeforeAsync",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 470
+  },
+  {
+    "tool": "run_command",
+    "keys": [
+      "CommandLine",
+      "Cwd",
+      "WaitMsBeforeAsync"
+    ],
+    "count": 28
+  },
+  {
+    "tool": "run_command",
+    "keys": [
+      "CommandLine",
+      "Cwd",
+      "WaitMsBeforeAsync",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 9016
+  },
+  {
+    "tool": "run_command",
+    "keys": [
+      "CommandLine",
+      "IsDaemon",
+      "WaitMsBeforeAsync",
+      "toolSummary"
+    ],
+    "count": 43
+  },
+  {
+    "tool": "run_command",
+    "keys": [
+      "CommandLine",
+      "WaitMsBeforeAsync",
+      "toolSummary"
+    ],
+    "count": 2296
+  },
+  {
+    "tool": "schedule",
+    "keys": [
+      "DurationSeconds",
+      "Prompt",
+      "TimerCondition"
+    ],
+    "count": 3
+  },
+  {
+    "tool": "schedule",
+    "keys": [
+      "DurationSeconds",
+      "Prompt",
+      "TimerCondition",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 123
+  },
+  {
+    "tool": "schedule",
+    "keys": [
+      "DurationSeconds",
+      "Prompt",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 41
+  },
+  {
+    "tool": "search_marketplace",
+    "keys": [],
+    "count": 0
+  },
+  {
+    "tool": "search_web",
+    "keys": [
+      "domain",
+      "query",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 27
+  },
+  {
+    "tool": "search_web",
+    "keys": [
+      "query"
+    ],
+    "count": 30
+  },
+  {
+    "tool": "search_web",
+    "keys": [
+      "query",
+      "toolAction"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "search_web",
+    "keys": [
+      "query",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 171
+  },
+  {
+    "tool": "send_message",
+    "keys": [
+      "Message",
+      "Recipient"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "view_file",
+    "keys": [
+      "AbsolutePath"
+    ],
+    "count": 20
+  },
+  {
+    "tool": "view_file",
+    "keys": [
+      "AbsolutePath",
+      "ContentOffset",
+      "EndLine",
+      "IsSkillFile",
+      "StartLine"
+    ],
+    "count": 17
+  },
+  {
+    "tool": "view_file",
+    "keys": [
+      "AbsolutePath",
+      "ContentOffset",
+      "EndLine",
+      "StartLine",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 1770
+  },
+  {
+    "tool": "view_file",
+    "keys": [
+      "AbsolutePath",
+      "ContentOffset",
+      "StartLine",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 31
+  },
+  {
+    "tool": "view_file",
+    "keys": [
+      "AbsolutePath",
+      "ContentOffset",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 11
+  },
+  {
+    "tool": "view_file",
+    "keys": [
+      "AbsolutePath",
+      "EndLine",
+      "IsSkillFile",
+      "StartLine",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 16
+  },
+  {
+    "tool": "view_file",
+    "keys": [
+      "AbsolutePath",
+      "EndLine",
+      "StartLine"
+    ],
+    "count": 143
+  },
+  {
+    "tool": "view_file",
+    "keys": [
+      "AbsolutePath",
+      "EndLine",
+      "StartLine",
+      "toolAction"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "view_file",
+    "keys": [
+      "AbsolutePath",
+      "EndLine",
+      "StartLine",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 5853
+  },
+  {
+    "tool": "view_file",
+    "keys": [
+      "AbsolutePath",
+      "EndLine",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 10
+  },
+  {
+    "tool": "view_file",
+    "keys": [
+      "AbsolutePath",
+      "IsSkillFile",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 24
+  },
+  {
+    "tool": "view_file",
+    "keys": [
+      "AbsolutePath",
+      "StartLine"
+    ],
+    "count": 30
+  },
+  {
+    "tool": "view_file",
+    "keys": [
+      "AbsolutePath",
+      "StartLine",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 103
+  },
+  {
+    "tool": "view_file",
+    "keys": [
+      "AbsolutePath",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 1965
+  },
+  {
+    "tool": "write_file",
+    "keys": [
+      "ArtifactMetadata",
+      "Content",
+      "Overwrite",
+      "Path"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "write_file",
+    "keys": [
+      "Content",
+      "Overwrite",
+      "Path"
+    ],
+    "count": 143
+  },
+  {
+    "tool": "write_file",
+    "keys": [
+      "Content",
+      "Path"
+    ],
+    "count": 92
+  },
+  {
+    "tool": "write_to_file",
+    "keys": [
+      "ArtifactMetadata",
+      "CodeContent",
+      "Description",
+      "Overwrite",
+      "TargetFile"
+    ],
+    "count": 1
+  },
+  {
+    "tool": "write_to_file",
+    "keys": [
+      "ArtifactMetadata",
+      "CodeContent",
+      "Description",
+      "Overwrite",
+      "TargetFile",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 187
+  },
+  {
+    "tool": "write_to_file",
+    "keys": [
+      "CodeContent",
+      "Description",
+      "IsArtifact",
+      "Overwrite",
+      "TargetFile",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 2
+  },
+  {
+    "tool": "write_to_file",
+    "keys": [
+      "CodeContent",
+      "Description",
+      "Overwrite",
+      "TargetFile",
+      "toolAction",
+      "toolSummary"
+    ],
+    "count": 1791
+  }
+]

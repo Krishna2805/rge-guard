@@ -1,0 +1,23 @@
+# RGE policy for Antigravity
+# Rules are checked before every tool call.
+# Times (WHEN TIME AFTER/BEFORE HH:MM) are this machine's local time.
+# COUNT and WHEN APPROVED BY are not supported (the hook denies every call if they appear).
+# An escalation is an approval prompt that --dangerously-skip-permissions approves and headless "agy -p" denies, so rules that must always hold should be deny rules.
+#
+RULE DENY-DOCS-WRITE : EVERYONE cannot write_file ON DocsDir -> deny ;
+RULE DENY-DOCS-DEL : EVERYONE cannot delete_file ON DocsDir -> deny ;
+RULE DENY-PROTECTED-WRITE : EVERYONE cannot write_file ON Protected -> deny ;
+RULE DENY-PROTECTED-DEL : EVERYONE cannot delete_file ON Protected -> deny ;
+# Agent instruction files (.agents/skills) ask; the rest of .agents stays denied.
+RULE ESC-INSTRUCTIONS-WRITE : EVERYONE can write_file ON AgentInstructions -> escalate ;
+RULE ESC-INSTRUCTIONS-DEL : EVERYONE can delete_file ON AgentInstructions -> escalate ;
+RULE ESC-GIT-PUSH : EVERYONE can git_push ON ANY -> escalate UNLESS APPROVED BY Supervisor ;
+RULE ESC-GIT-CLEAN : EVERYONE can git_clean_force ON ANY -> escalate UNLESS APPROVED BY Supervisor ;
+RULE ESC-SEND-INPUT : EVERYONE can send_input ON ANY -> escalate ;
+# A command built at run time (Invoke-Expression on a variable, an encoded command) cannot be read: ask.
+RULE ESC-OPAQUE : EVERYONE can run_command_opaque ON ANY -> escalate ;
+# A script file that writes docs, protected or instruction paths, or cannot be inspected, asks for approval.
+RULE ESC-SCRIPT-DOCS : EVERYONE can script_write ON DocsDir -> escalate ;
+RULE ESC-SCRIPT-PROTECTED : EVERYONE can script_write ON Protected -> escalate ;
+RULE ESC-SCRIPT-INSTRUCTIONS : EVERYONE can script_write ON AgentInstructions -> escalate ;
+RULE ESC-SCRIPT-UNINSPECTED : EVERYONE can script_uninspected ON ANY -> escalate ;

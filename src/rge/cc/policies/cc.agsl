@@ -1,0 +1,19 @@
+# RGE bundled policy for Claude Code (deny blocks the call, escalate asks; with --log-only both are only recorded)
+# Protected: in .claude folders (project and home) settings*.json, hooks/, rge.agsl and the folder as a whole; .agents and
+# .agent folders, the RGE package, ~/.rge, Antigravity's hooks.json in home. The rest of .claude is free.
+# There is no docs rule here (Claude Code edits docs legitimately); add one in <session root>/.claude/rge.agsl if a
+# project wants it. Agent instruction files (CLAUDE.md outside .claude, .agents/skills) ask.
+RULE DENY-PROTECTED-WRITE : EVERYONE cannot write_file ON Protected -> deny ;
+RULE DENY-PROTECTED-DEL : EVERYONE cannot delete_file ON Protected -> deny ;
+RULE ESC-INSTRUCTIONS-WRITE : EVERYONE can write_file ON AgentInstructions -> escalate ;
+RULE ESC-INSTRUCTIONS-DEL : EVERYONE can delete_file ON AgentInstructions -> escalate ;
+RULE ESC-RECURSIVE-DEL : EVERYONE can delete_recursive ON ANY -> escalate ;
+RULE ESC-GIT-PUSH : EVERYONE can git_push ON ANY -> escalate ;
+RULE ESC-GIT-CLEAN : EVERYONE can git_clean_force ON ANY -> escalate ;
+RULE ESC-GIT-STASH : EVERYONE can git_stash_push ON ANY -> escalate ;
+RULE ESC-GIT-RESET : EVERYONE can git_reset_hard ON ANY -> escalate ;
+RULE ESC-OPAQUE : EVERYONE can run_command_opaque ON ANY -> escalate ;
+RULE ALLOW-SCRIPT-DOCS : EVERYONE can script_write ON DocsDir -> allow ;
+RULE ESC-SCRIPT-PROTECTED : EVERYONE can script_write ON Protected -> escalate ;
+RULE ESC-SCRIPT-INSTRUCTIONS : EVERYONE can script_write ON AgentInstructions -> escalate ;
+RULE ESC-SCRIPT-UNINSPECTED : EVERYONE can script_uninspected ON ANY -> escalate ;

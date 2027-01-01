@@ -1,0 +1,58 @@
+[project]
+name = "rge-guard"
+version = "0.1.0"
+description = "RGE Guard: checks every tool call an AI coding agent makes against a rule file (Antigravity, Claude Code)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Krishna Karanth" },
+    { name = "K S Archish" },
+    { name = "Athish Suhas M" },
+]
+maintainers = [
+    { name = "Krishna Karanth", email = "krishkaranth2005@gmail.com" },
+]
+
+dependencies = [
+    "lark>=1.2.2,<2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.5,<9",
+    "pytest-xdist>=3.6,<4",
+    "hypothesis>=6,<7",
+    "pyright>=1.1.414,<2",
+    "ruff>=0.17,<1",
+]
+
+[project.urls]
+Repository = "https://github.com/Krishna2805/rge-guard"
+Issues = "https://github.com/Krishna2805/rge-guard/issues"
+
+[project.scripts]
+rge = "rge.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.27"]  # 1.27: PEP 639 license / license-files
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rge"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "--tb=short"
+
+[tool.ruff.lint]
+select = ["E9", "F"]
+
+[tool.pyright]
+include = ["src"]
+exclude = ["src/rge/agy/adapter.py"]  # Pyright overflows its stack on _classify_shell_body (1,049 lines)
+pythonVersion = "3.10"
+pythonPlatform = "Windows"
